@@ -1,6 +1,7 @@
 import React, { useMemo, useRef, useState } from 'react';
 import {
   Download,
+  FileSpreadsheet,
   Plus,
   Search,
   Sliders,
@@ -12,10 +13,12 @@ import { ALL_BRANDS, buildDemoReferenceSvg } from '../data/demoAssets';
 import type { DeviceBrand, DeviceProfile } from '../types/studio';
 import { validateDeviceProfile } from '../utils/geometry';
 import { triggerJsonDownload } from '../utils/storage';
+import { ImportDevicesExcelModal } from './ImportDevicesExcelModal';
 
 interface DeviceProfilesViewProps {
   devices: DeviceProfile[];
   onCreateDevice: (device: DeviceProfile) => void;
+  onCreateDevices: (devices: DeviceProfile[], openFirstInCalibration?: boolean) => void;
   onDeleteDevice: (id: string) => void;
   onOpenCalibration: (id: string) => void;
   onUseInStudio: (id: string) => void;
@@ -25,6 +28,7 @@ interface DeviceProfilesViewProps {
 export const DeviceProfilesView: React.FC<DeviceProfilesViewProps> = ({
   devices,
   onCreateDevice,
+  onCreateDevices,
   onDeleteDevice,
   onOpenCalibration,
   onUseInStudio,
@@ -33,6 +37,7 @@ export const DeviceProfilesView: React.FC<DeviceProfilesViewProps> = ({
   const [search, setSearch] = useState('');
   const [brandFilter, setBrandFilter] = useState<string>('All');
   const [showCreateModal, setShowCreateModal] = useState(false);
+  const [showExcelImportModal, setShowExcelImportModal] = useState(false);
   const [brand, setBrand] = useState<DeviceBrand>('Samsung');
   const [series, setSeries] = useState('');
   const [model, setModel] = useState('');
@@ -155,7 +160,15 @@ export const DeviceProfilesView: React.FC<DeviceProfilesViewProps> = ({
               Normalized 0–1 body &amp; camera geometry database. Demo profiles are explicitly marked Unvalidated until calibrated against your photo.
             </p>
           </div>
-          <div className="flex items-center gap-2">
+          <div className="flex flex-wrap items-center gap-2">
+            <button
+              type="button"
+              onClick={() => setShowExcelImportModal(true)}
+              className="inline-flex items-center gap-1.5 px-3.5 py-2 text-xs font-medium border border-emerald-200 bg-emerald-50 text-emerald-800 rounded-xl hover:bg-emerald-100 whitespace-nowrap"
+            >
+              <FileSpreadsheet className="w-3.5 h-3.5" />
+              Import Excel
+            </button>
             <button
               type="button"
               onClick={() => importInputRef.current?.click()}
@@ -389,6 +402,15 @@ export const DeviceProfilesView: React.FC<DeviceProfilesViewProps> = ({
             </div>
           </form>
         </div>
+      )}
+      {showExcelImportModal && (
+        <ImportDevicesExcelModal
+          onClose={() => setShowExcelImportModal(false)}
+          onImportDevices={(importedProfiles, openFirst) => {
+            onCreateDevices(importedProfiles, openFirst);
+          }}
+          onToast={onToast}
+        />
       )}
     </div>
   );

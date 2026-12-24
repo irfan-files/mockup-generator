@@ -141,6 +141,39 @@ export async function requestWorkerGenerateImage(params: {
   }
 }
 
+export async function fetchRemoteDeviceImage(
+  imageUrl: string,
+  suggestedName?: string
+): Promise<{
+  ok: boolean;
+  dataUrl?: string;
+  contentType?: string;
+  sizeBytes?: number;
+  savedPath?: string;
+  error?: string;
+}> {
+  try {
+    const res = await fetch('/api/devices/fetch-image', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ imageUrl, suggestedName }),
+    });
+    return (await res.json()) as {
+      ok: boolean;
+      dataUrl?: string;
+      contentType?: string;
+      sizeBytes?: number;
+      savedPath?: string;
+      error?: string;
+    };
+  } catch (err) {
+    return {
+      ok: false,
+      error: err instanceof Error ? err.message : 'Gagal menghubungi server lokal.',
+    };
+  }
+}
+
 export function triggerFileDownload(dataUrl: string, filename: string): void {
   const link = document.createElement('a');
   link.href = dataUrl;

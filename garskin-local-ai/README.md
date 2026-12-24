@@ -7,7 +7,7 @@ Local-first, offline-capable backend and two-computer LAN worker stack for **Gar
 - **Computer A — MacBook Pro M1 Pro (16 GB RAM)**
   - FastAPI Server (`server/main.py`, port `8000`)
   - SQLite Database (`data/garskin.db`)
-  - Deterministic Flat 2D Renderer (`server/renderer/mockup_engine.py`)
+  - Deterministic Flat 2D Renderer (`server/renderer/mockup_engine.py`, supports `cutout_mode="per_lens"` and `"full_island"`)
   - Local folders under `data/devices/`, `data/artworks/`, `data/references/`, `data/outputs/`
 - **Computer B — Windows Laptop (Intel Arc A350M 4 GB VRAM, 32 GB RAM)**
   - FastAPI AI Worker (`worker/main.py`, port `8010`)

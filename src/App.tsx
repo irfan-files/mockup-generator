@@ -726,6 +726,18 @@ export default function App() {
             <DeviceProfilesView
               devices={devices}
               onCreateDevice={(dev) => setDevices((prev) => [dev, ...prev])}
+              onCreateDevices={(imported, openFirst) => {
+                if (imported.length === 0) return;
+                setDevices((prev) => [...imported, ...prev]);
+                pushToast(
+                  `Berhasil mengimpor ${imported.length} profil HP dari Excel/URL. Kalibrasi posisi lensa kamera di Calibration Editor.`,
+                  'success'
+                );
+                if (openFirst) {
+                  setCalibrationDeviceId(imported[0].id);
+                  setActiveNav('calibration');
+                }
+              }}
               onDeleteDevice={(id) => {
                 setDevices((prev) => prev.filter((d) => d.id !== id));
                 setSelectedDeviceIds((prev) => prev.filter((x) => x !== id));
