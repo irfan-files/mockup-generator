@@ -133,7 +133,7 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
             </span>
           </label>
           <label className="block">
-            <span className="text-xs text-neutral-600">Max Reference Images per Project</span>
+            <span className="block text-xs text-neutral-600">Max Reference Images per Project</span>
             <input
               type="number"
               min={2}

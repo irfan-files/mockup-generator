@@ -216,21 +216,37 @@ async function startServer() {
       res.status(400).json({ ok: false, error: 'relativePath and dataUrl are required.' });
       return;
     }
-    const sanitized = path.normalize(relativePath).replace(/^(\.\.(\/|\\|$))+/, '');
-    const targetPath = path.resolve(OUTPUTS_DIR, sanitized);
+    const trimmedPath = relativePath.trim();
+    if (
+      !trimmedPath ||
+      path.isAbsolute(trimmedPath) ||
+      trimmedPath.includes('..') ||
+      trimmedPath.includes('\\') ||
+      trimmedPath.includes('\0')
+    ) {
+      res.status(400).json({ ok: false, error: 'Invalid output path.' });
+      return;
+    }
+    const ext = path.extname(trimmedPath).toLowerCase();
+    if (!['.png', '.jpg', '.jpeg', '.webp'].includes(ext)) {
+      res.status(400).json({ ok: false, error: 'Only PNG, JPG, JPEG, and WebP output files are allowed.' });
+      return;
+    }
+    const normalized = path.normalize(trimmedPath);
+    const targetPath = path.resolve(OUTPUTS_DIR, normalized);
     if (!targetPath.startsWith(OUTPUTS_DIR + path.sep)) {
       res.status(400).json({ ok: false, error: 'Invalid output path.' });
       return;
     }
-    const commaIdx = dataUrl.indexOf(',');
-    if (commaIdx === -1) {
-      res.status(400).json({ ok: false, error: 'Invalid data URL.' });
+    const headerMatch = dataUrl.match(/^data:(image\/(png|jpeg|jpg|webp));base64,/i);
+    if (!headerMatch) {
+      res.status(400).json({ ok: false, error: 'Invalid image data URL.' });
       return;
     }
-    const b64 = dataUrl.slice(commaIdx + 1);
+    const b64 = dataUrl.slice(headerMatch[0].length);
     fs.mkdirSync(path.dirname(targetPath), { recursive: true });
     fs.writeFileSync(targetPath, Buffer.from(b64, 'base64'));
-    res.json({ ok: true, path: sanitized });
+    res.json({ ok: true, path: normalized });
   });
 
   // Fetch a remote public smartphone rear image URL via HTTP/HTTPS (avoids browser CORS issues)

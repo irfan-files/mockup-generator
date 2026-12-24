@@ -67,6 +67,7 @@ async def render_mockup(
     reference: Optional[UploadFile] = File(None),
     fit_mode: str = Form("fill"),
     fmt: str = Form("png"),
+    cutout_mode: str = Form("per_lens"),
     allow_unvalidated_preview: bool = Form(False),
 ):
     profile = db.get_device(device_id)
@@ -89,7 +90,14 @@ async def render_mockup(
         ch = int(profile["canvas"]["height"])
         ref_img = Image.new("RGBA", (cw, ch), (45, 48, 56, 255))
 
-    result = render_flat_2d_mockup(profile, art_img, ref_img, fit_mode=fit_mode)
+    resolved_cutout = cutout_mode if cutout_mode in ("per_lens", "full_island") else "per_lens"
+    result = render_flat_2d_mockup(
+        profile,
+        art_img,
+        ref_img,
+        fit_mode=fit_mode,
+        cutout_mode=resolved_cutout,
+    )
     out_id = f"{profile['brand']}_{profile['model']}_{uuid.uuid4().hex[:6]}".replace(" ", "_").lower()
     out_path = OUTPUTS_DIR / profile["brand"].lower().replace(" ", "_") / profile["model"].lower().replace(" ", "_") / f"{out_id}.{fmt}"
     saved = save_mockup(result, str(out_path), fmt=fmt)
