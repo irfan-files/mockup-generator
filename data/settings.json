@@ -1,0 +1,32 @@
+{
+  "serverUrl": "http://localhost:8000",
+  "workerUrl": "http://192.168.1.50:8010",
+  "defaultEngine": "flat_2d",
+  "defaultWorkerModel": "flux1_schnell",
+  "defaultQuantization": "gguf_q4",
+  "defaultBackground": "white",
+  "defaultBackgroundColor": "#ffffff",
+  "defaultFormat": "png",
+  "defaultResolution": "2K",
+  "defaultFitMode": "fill",
+  "maxReferenceImages": 24,
+  "confirmOverwrite": true,
+  "outputPattern": "{brand}/{model}/{model}_{artwork}",
+  "promptPresets": [
+    {
+      "id": "preset-catalog-flat",
+      "name": "Catalog Flat 2D (Default)",
+      "instruction": "Use @Image 1 as the phone body reference. Apply @Image 2 as the Garskin vinyl design covering the entire rear body. Keep all camera lenses, flash, sensors, and cutouts uncovered. Straight rear view, flat 2D catalog style."
+    },
+    {
+      "id": "preset-bg-ref",
+      "name": "With Background Reference",
+      "instruction": "Use @Image 1 as the smartphone body reference, @Image 2 as the Garskin artwork, and @Image 3 as the background reference. Keep straight rear view, flat 2D, and leave every camera and flash cutout uncovered."
+    },
+    {
+      "id": "preset-id-default",
+      "name": "Bahasa Indonesia — Standar",
+      "instruction": "Gunakan @Image 1 sebagai referensi bodi HP. Gunakan @Image 2 sebagai desain Garskin. Terapkan @Image 2 menutupi seluruh bagian belakang bodi HP. Jangan menutupi kamera, flash, sensor, atau lubang lainnya. Pertahankan bentuk bodi dan tata letak kamera sesuai profil terkalibrasi."
+    }
+  ]
+}

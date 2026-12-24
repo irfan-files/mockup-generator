@@ -1,0 +1,6 @@
+{
+  "name": "Garskin Studio",
+  "description": "Local-first deterministic mockup generator and visual calibration studio for smartphone Garskin vinyl skins.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

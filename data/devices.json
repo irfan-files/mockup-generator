@@ -1,0 +1,508 @@
+[
+  {
+    "id": "demo-iphone-triple",
+    "brand": "Apple",
+    "series": "iPhone Demo",
+    "model": "DEMO Triple-Lens Pro",
+    "variant": "Square Island",
+    "canvas": {
+      "width": 1000,
+      "height": 2000
+    },
+    "body": {
+      "x": 0.14,
+      "y": 0.08,
+      "width": 0.72,
+      "height": 0.84,
+      "cornerRadius": 0.105
+    },
+    "safeArea": {
+      "x": 0.18,
+      "y": 0.34,
+      "width": 0.64,
+      "height": 0.54
+    },
+    "bodyColorHex": "#3f4248",
+    "cutouts": [
+      {
+        "id": "ip-mod",
+        "name": "camera_module",
+        "type": "rounded_rect",
+        "purpose": "camera_module",
+        "x": 0.18,
+        "y": 0.105,
+        "width": 0.32,
+        "height": 0.165,
+        "cornerRadius": 0.065,
+        "preserveReference": true
+      },
+      {
+        "id": "ip-c1",
+        "name": "camera_top",
+        "type": "circle",
+        "purpose": "camera",
+        "x": 0.255,
+        "y": 0.145,
+        "radius": 0.056,
+        "preserveReference": true
+      },
+      {
+        "id": "ip-c2",
+        "name": "camera_bottom",
+        "type": "circle",
+        "purpose": "camera",
+        "x": 0.255,
+        "y": 0.228,
+        "radius": 0.056,
+        "preserveReference": true
+      },
+      {
+        "id": "ip-c3",
+        "name": "camera_mid",
+        "type": "circle",
+        "purpose": "camera",
+        "x": 0.415,
+        "y": 0.186,
+        "radius": 0.056,
+        "preserveReference": true
+      },
+      {
+        "id": "ip-fl",
+        "name": "flash",
+        "type": "circle",
+        "purpose": "flash",
+        "x": 0.415,
+        "y": 0.129,
+        "radius": 0.022,
+        "preserveReference": true
+      },
+      {
+        "id": "ip-ld",
+        "name": "lidar_sensor",
+        "type": "circle",
+        "purpose": "lidar",
+        "x": 0.415,
+        "y": 0.244,
+        "radius": 0.022,
+        "preserveReference": true
+      }
+    ],
+    "referenceImageName": "demo_iphone_triple_ref.svg",
+    "validated": false,
+    "isDemo": true,
+    "version": 1,
+    "notes": "DEMO template only. Calibrate against your actual reference photo before final export.",
+    "updatedAt": "2026-12-24T09:00:00Z",
+    "calibrationHistory": [
+      {
+        "version": 1,
+        "timestamp": "2026-12-24T09:00:00Z",
+        "note": "Initial DEMO template generated locally",
+        "validated": false
+      }
+    ],
+    "referenceImageUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221000%22%20height%3D%222000%22%20viewBox%3D%220%200%201000%202000%22%3E%0A%20%20%3Cdefs%3E%0A%20%20%20%20%3ClinearGradient%20id%3D%22bodyGrad%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%233f4248%22%20%2F%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%2255%25%22%20stop-color%3D%22%2325272d%22%20%2F%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%233f4248%22%20%2F%3E%0A%20%20%20%20%3C%2FlinearGradient%3E%0A%20%20%20%20%3ClinearGradient%20id%3D%22islandGrad%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%232c2e35%22%20%2F%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%2250%25%22%20stop-color%3D%22%23191a1f%22%20%2F%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%2326282f%22%20%2F%3E%0A%20%20%20%20%3C%2FlinearGradient%3E%0A%20%20%20%20%3CradialGradient%20id%3D%22lensGrad%22%20cx%3D%2238%25%22%20cy%3D%2235%25%22%20r%3D%2265%25%22%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%232a3c63%22%20%2F%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%2250%25%22%20stop-color%3D%22%230d1322%22%20%2F%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%2305060a%22%20%2F%3E%0A%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%3C%2Fdefs%3E%0A%20%20%3Crect%20width%3D%221000%22%20height%3D%222000%22%20fill%3D%22%23ffffff%22%20%2F%3E%0A%20%20%3Crect%20x%3D%22140%22%20y%3D%22160%22%20width%3D%22720%22%20height%3D%221680%22%20rx%3D%22105%22%20fill%3D%22url(%23bodyGrad)%22%20stroke%3D%22%235b5e66%22%20stroke-width%3D%225%22%20%2F%3E%0A%20%20%3Crect%20x%3D%22146%22%20y%3D%22166%22%20width%3D%22708%22%20height%3D%221668%22%20rx%3D%2299%22%20fill%3D%22none%22%20stroke%3D%22rgba(255%2C255%2C255%2C0.14)%22%20stroke-width%3D%222%22%20%2F%3E%0A%20%20%0A%20%20%20%20%20%20%20%20%20%20%3Crect%20x%3D%22180%22%20y%3D%22210%22%20width%3D%22320%22%20height%3D%22330%22%20rx%3D%2265%22%20fill%3D%22%231b1c20%22%20stroke%3D%22%233f4148%22%20stroke-width%3D%224%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%3Crect%20x%3D%22185%22%20y%3D%22215%22%20width%3D%22310%22%20height%3D%22320%22%20rx%3D%2261%22%20fill%3D%22url(%23islandGrad)%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%0A%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22255%22%20cy%3D%22290%22%20r%3D%2256%22%20fill%3D%22%23121316%22%20stroke%3D%22%234c4f57%22%20stroke-width%3D%225%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22255%22%20cy%3D%22290%22%20r%3D%2244.800000000000004%22%20fill%3D%22%231c1e24%22%20stroke%3D%22%232d3038%22%20stroke-width%3D%222%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22255%22%20cy%3D%22290%22%20r%3D%2231.360000000000003%22%20fill%3D%22%230a0c10%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22255%22%20cy%3D%22290%22%20r%3D%2223.52%22%20fill%3D%22url(%23lensGrad)%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22255%22%20cy%3D%22290%22%20r%3D%2212.32%22%20fill%3D%22%2305070c%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22246.04%22%20cy%3D%22279.92%22%20r%3D%225.6000000000000005%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.48%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22262.84%22%20cy%3D%22297.84%22%20r%3D%223.08%22%20fill%3D%22%237db4ff%22%20opacity%3D%220.45%22%20%2F%3E%0A%20%20%20%20%20%20%0A%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22255%22%20cy%3D%22456%22%20r%3D%2256%22%20fill%3D%22%23121316%22%20stroke%3D%22%234c4f57%22%20stroke-width%3D%225%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22255%22%20cy%3D%22456%22%20r%3D%2244.800000000000004%22%20fill%3D%22%231c1e24%22%20stroke%3D%22%232d3038%22%20stroke-width%3D%222%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22255%22%20cy%3D%22456%22%20r%3D%2231.360000000000003%22%20fill%3D%22%230a0c10%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22255%22%20cy%3D%22456%22%20r%3D%2223.52%22%20fill%3D%22url(%23lensGrad)%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22255%22%20cy%3D%22456%22%20r%3D%2212.32%22%20fill%3D%22%2305070c%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22246.04%22%20cy%3D%22445.92%22%20r%3D%225.6000000000000005%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.48%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22262.84%22%20cy%3D%22463.84%22%20r%3D%223.08%22%20fill%3D%22%237db4ff%22%20opacity%3D%220.45%22%20%2F%3E%0A%20%20%20%20%20%20%0A%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22415%22%20cy%3D%22372%22%20r%3D%2256%22%20fill%3D%22%23121316%22%20stroke%3D%22%234c4f57%22%20stroke-width%3D%225%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22415%22%20cy%3D%22372%22%20r%3D%2244.800000000000004%22%20fill%3D%22%231c1e24%22%20stroke%3D%22%232d3038%22%20stroke-width%3D%222%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22415%22%20cy%3D%22372%22%20r%3D%2231.360000000000003%22%20fill%3D%22%230a0c10%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22415%22%20cy%3D%22372%22%20r%3D%2223.52%22%20fill%3D%22url(%23lensGrad)%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22415%22%20cy%3D%22372%22%20r%3D%2212.32%22%20fill%3D%22%2305070c%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22406.04%22%20cy%3D%22361.92%22%20r%3D%225.6000000000000005%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.48%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22422.84%22%20cy%3D%22379.84%22%20r%3D%223.08%22%20fill%3D%22%237db4ff%22%20opacity%3D%220.45%22%20%2F%3E%0A%20%20%20%20%20%20%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22415%22%20cy%3D%22258%22%20r%3D%2222%22%20fill%3D%22%232b2d33%22%20stroke%3D%22%2352555e%22%20stroke-width%3D%223%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22415%22%20cy%3D%22258%22%20r%3D%2215.84%22%20fill%3D%22%23f5e6c4%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22415%22%20cy%3D%22258%22%20r%3D%229.9%22%20fill%3D%22%23fff8e3%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22415%22%20cy%3D%22488%22%20r%3D%2222%22%20fill%3D%22%23141518%22%20stroke%3D%22%233e4149%22%20stroke-width%3D%223%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22415%22%20cy%3D%22488%22%20r%3D%2212.100000000000001%22%20fill%3D%22%23232938%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%0A%20%20%3Ctext%20x%3D%22500%22%20y%3D%221638.4%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-size%3D%2220%22%20fill%3D%22rgba(255%2C255%2C255%2C0.28)%22%20text-anchor%3D%22middle%22%20letter-spacing%3D%223%22%3EDEMO%20TEMPLATE%3C%2Ftext%3E%0A%3C%2Fsvg%3E"
+  },
+  {
+    "id": "demo-samsung-vertical",
+    "brand": "Samsung",
+    "series": "Galaxy S Demo",
+    "model": "DEMO Ultra Vertical",
+    "variant": "Individual Rings",
+    "canvas": {
+      "width": 1000,
+      "height": 2000
+    },
+    "body": {
+      "x": 0.14,
+      "y": 0.075,
+      "width": 0.72,
+      "height": 0.85,
+      "cornerRadius": 0.032
+    },
+    "safeArea": {
+      "x": 0.18,
+      "y": 0.34,
+      "width": 0.64,
+      "height": 0.54
+    },
+    "bodyColorHex": "#2f333a",
+    "cutouts": [
+      {
+        "id": "ss-c1",
+        "name": "camera_1",
+        "type": "circle",
+        "purpose": "camera",
+        "x": 0.255,
+        "y": 0.145,
+        "radius": 0.052,
+        "preserveReference": true
+      },
+      {
+        "id": "ss-c2",
+        "name": "camera_2",
+        "type": "circle",
+        "purpose": "camera",
+        "x": 0.255,
+        "y": 0.215,
+        "radius": 0.052,
+        "preserveReference": true
+      },
+      {
+        "id": "ss-c3",
+        "name": "camera_3",
+        "type": "circle",
+        "purpose": "camera",
+        "x": 0.255,
+        "y": 0.285,
+        "radius": 0.052,
+        "preserveReference": true
+      },
+      {
+        "id": "ss-s1",
+        "name": "sensor_top",
+        "type": "circle",
+        "purpose": "sensor",
+        "x": 0.395,
+        "y": 0.145,
+        "radius": 0.032,
+        "preserveReference": true
+      },
+      {
+        "id": "ss-fl",
+        "name": "flash",
+        "type": "circle",
+        "purpose": "flash",
+        "x": 0.395,
+        "y": 0.205,
+        "radius": 0.019,
+        "preserveReference": true
+      },
+      {
+        "id": "ss-s2",
+        "name": "tele_aux",
+        "type": "circle",
+        "purpose": "camera",
+        "x": 0.395,
+        "y": 0.275,
+        "radius": 0.036,
+        "preserveReference": true
+      }
+    ],
+    "referenceImageName": "demo_samsung_vertical_ref.svg",
+    "validated": false,
+    "isDemo": true,
+    "version": 1,
+    "notes": "DEMO template only. Verify ring centers and diameters against real rear-view reference.",
+    "updatedAt": "2026-12-24T09:00:00Z",
+    "calibrationHistory": [
+      {
+        "version": 1,
+        "timestamp": "2026-12-24T09:00:00Z",
+        "note": "Initial DEMO template generated locally",
+        "validated": false
+      }
+    ],
+    "referenceImageUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221000%22%20height%3D%222000%22%20viewBox%3D%220%200%201000%202000%22%3E%0A%20%20%3Cdefs%3E%0A%20%20%20%20%3ClinearGradient%20id%3D%22bodyGrad%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%232f333a%22%20%2F%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%2255%25%22%20stop-color%3D%22%2325272d%22%20%2F%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%232f333a%22%20%2F%3E%0A%20%20%20%20%3C%2FlinearGradient%3E%0A%20%20%20%20%3ClinearGradient%20id%3D%22islandGrad%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%232c2e35%22%20%2F%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%2250%25%22%20stop-color%3D%22%23191a1f%22%20%2F%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%2326282f%22%20%2F%3E%0A%20%20%20%20%3C%2FlinearGradient%3E%0A%20%20%20%20%3CradialGradient%20id%3D%22lensGrad%22%20cx%3D%2238%25%22%20cy%3D%2235%25%22%20r%3D%2265%25%22%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%232a3c63%22%20%2F%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%2250%25%22%20stop-color%3D%22%230d1322%22%20%2F%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%2305060a%22%20%2F%3E%0A%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%3C%2Fdefs%3E%0A%20%20%3Crect%20width%3D%221000%22%20height%3D%222000%22%20fill%3D%22%23ffffff%22%20%2F%3E%0A%20%20%3Crect%20x%3D%22140%22%20y%3D%22150%22%20width%3D%22720%22%20height%3D%221700%22%20rx%3D%2232%22%20fill%3D%22url(%23bodyGrad)%22%20stroke%3D%22%235b5e66%22%20stroke-width%3D%225%22%20%2F%3E%0A%20%20%3Crect%20x%3D%22146%22%20y%3D%22156%22%20width%3D%22708%22%20height%3D%221688%22%20rx%3D%2226%22%20fill%3D%22none%22%20stroke%3D%22rgba(255%2C255%2C255%2C0.14)%22%20stroke-width%3D%222%22%20%2F%3E%0A%20%20%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22255%22%20cy%3D%22290%22%20r%3D%2252%22%20fill%3D%22%23121316%22%20stroke%3D%22%234c4f57%22%20stroke-width%3D%225%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22255%22%20cy%3D%22290%22%20r%3D%2241.6%22%20fill%3D%22%231c1e24%22%20stroke%3D%22%232d3038%22%20stroke-width%3D%222%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22255%22%20cy%3D%22290%22%20r%3D%2229.120000000000005%22%20fill%3D%22%230a0c10%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22255%22%20cy%3D%22290%22%20r%3D%2221.84%22%20fill%3D%22url(%23lensGrad)%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22255%22%20cy%3D%22290%22%20r%3D%2211.44%22%20fill%3D%22%2305070c%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22246.68%22%20cy%3D%22280.64%22%20r%3D%225.2%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.48%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22262.28%22%20cy%3D%22297.28%22%20r%3D%222.86%22%20fill%3D%22%237db4ff%22%20opacity%3D%220.45%22%20%2F%3E%0A%20%20%20%20%20%20%0A%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22255%22%20cy%3D%22430%22%20r%3D%2252%22%20fill%3D%22%23121316%22%20stroke%3D%22%234c4f57%22%20stroke-width%3D%225%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22255%22%20cy%3D%22430%22%20r%3D%2241.6%22%20fill%3D%22%231c1e24%22%20stroke%3D%22%232d3038%22%20stroke-width%3D%222%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22255%22%20cy%3D%22430%22%20r%3D%2229.120000000000005%22%20fill%3D%22%230a0c10%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22255%22%20cy%3D%22430%22%20r%3D%2221.84%22%20fill%3D%22url(%23lensGrad)%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22255%22%20cy%3D%22430%22%20r%3D%2211.44%22%20fill%3D%22%2305070c%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22246.68%22%20cy%3D%22420.64%22%20r%3D%225.2%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.48%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22262.28%22%20cy%3D%22437.28%22%20r%3D%222.86%22%20fill%3D%22%237db4ff%22%20opacity%3D%220.45%22%20%2F%3E%0A%20%20%20%20%20%20%0A%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22255%22%20cy%3D%22570%22%20r%3D%2252%22%20fill%3D%22%23121316%22%20stroke%3D%22%234c4f57%22%20stroke-width%3D%225%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22255%22%20cy%3D%22570%22%20r%3D%2241.6%22%20fill%3D%22%231c1e24%22%20stroke%3D%22%232d3038%22%20stroke-width%3D%222%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22255%22%20cy%3D%22570%22%20r%3D%2229.120000000000005%22%20fill%3D%22%230a0c10%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22255%22%20cy%3D%22570%22%20r%3D%2221.84%22%20fill%3D%22url(%23lensGrad)%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22255%22%20cy%3D%22570%22%20r%3D%2211.44%22%20fill%3D%22%2305070c%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22246.68%22%20cy%3D%22560.64%22%20r%3D%225.2%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.48%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22262.28%22%20cy%3D%22577.28%22%20r%3D%222.86%22%20fill%3D%22%237db4ff%22%20opacity%3D%220.45%22%20%2F%3E%0A%20%20%20%20%20%20%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22395%22%20cy%3D%22290%22%20r%3D%2232%22%20fill%3D%22%23141518%22%20stroke%3D%22%233e4149%22%20stroke-width%3D%223%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22395%22%20cy%3D%22290%22%20r%3D%2217.6%22%20fill%3D%22%23232938%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22395%22%20cy%3D%22410%22%20r%3D%2219%22%20fill%3D%22%232b2d33%22%20stroke%3D%22%2352555e%22%20stroke-width%3D%223%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22395%22%20cy%3D%22410%22%20r%3D%2213.68%22%20fill%3D%22%23f5e6c4%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22395%22%20cy%3D%22410%22%20r%3D%228.55%22%20fill%3D%22%23fff8e3%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%0A%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22395%22%20cy%3D%22550%22%20r%3D%2236%22%20fill%3D%22%23121316%22%20stroke%3D%22%234c4f57%22%20stroke-width%3D%225%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22395%22%20cy%3D%22550%22%20r%3D%2228.8%22%20fill%3D%22%231c1e24%22%20stroke%3D%22%232d3038%22%20stroke-width%3D%222%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22395%22%20cy%3D%22550%22%20r%3D%2220.160000000000004%22%20fill%3D%22%230a0c10%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22395%22%20cy%3D%22550%22%20r%3D%2215.12%22%20fill%3D%22url(%23lensGrad)%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22395%22%20cy%3D%22550%22%20r%3D%227.92%22%20fill%3D%22%2305070c%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22389.24%22%20cy%3D%22543.52%22%20r%3D%223.6%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.48%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22400.04%22%20cy%3D%22555.04%22%20r%3D%221.98%22%20fill%3D%22%237db4ff%22%20opacity%3D%220.45%22%20%2F%3E%0A%20%20%20%20%20%20%0A%20%20%3Ctext%20x%3D%22500%22%20y%3D%221646%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-size%3D%2220%22%20fill%3D%22rgba(255%2C255%2C255%2C0.28)%22%20text-anchor%3D%22middle%22%20letter-spacing%3D%223%22%3EDEMO%20TEMPLATE%3C%2Ftext%3E%0A%3C%2Fsvg%3E"
+  },
+  {
+    "id": "demo-vivo-circular",
+    "brand": "Vivo",
+    "series": "X Series Demo",
+    "model": "DEMO Cinema Ring",
+    "variant": "Center Island",
+    "canvas": {
+      "width": 1000,
+      "height": 2000
+    },
+    "body": {
+      "x": 0.145,
+      "y": 0.08,
+      "width": 0.71,
+      "height": 0.84,
+      "cornerRadius": 0.085
+    },
+    "safeArea": {
+      "x": 0.18,
+      "y": 0.36,
+      "width": 0.64,
+      "height": 0.52
+    },
+    "bodyColorHex": "#353942",
+    "cutouts": [
+      {
+        "id": "vv-ring",
+        "name": "camera_ring",
+        "type": "circle",
+        "purpose": "camera_module",
+        "x": 0.5,
+        "y": 0.215,
+        "radius": 0.215,
+        "preserveReference": true
+      },
+      {
+        "id": "vv-c1",
+        "name": "main_cam",
+        "type": "circle",
+        "purpose": "camera",
+        "x": 0.425,
+        "y": 0.185,
+        "radius": 0.048,
+        "preserveReference": true
+      },
+      {
+        "id": "vv-c2",
+        "name": "ultra_cam",
+        "type": "circle",
+        "purpose": "camera",
+        "x": 0.575,
+        "y": 0.185,
+        "radius": 0.048,
+        "preserveReference": true
+      },
+      {
+        "id": "vv-c3",
+        "name": "portrait_cam",
+        "type": "circle",
+        "purpose": "camera",
+        "x": 0.425,
+        "y": 0.248,
+        "radius": 0.048,
+        "preserveReference": true
+      },
+      {
+        "id": "vv-c4",
+        "name": "periscope_cam",
+        "type": "circle",
+        "purpose": "camera",
+        "x": 0.575,
+        "y": 0.248,
+        "radius": 0.048,
+        "preserveReference": true
+      },
+      {
+        "id": "vv-fl",
+        "name": "aura_flash",
+        "type": "circle",
+        "purpose": "flash",
+        "x": 0.735,
+        "y": 0.132,
+        "radius": 0.025,
+        "preserveReference": true
+      }
+    ],
+    "referenceImageName": "demo_vivo_circular_ref.svg",
+    "validated": false,
+    "isDemo": true,
+    "version": 1,
+    "notes": "DEMO circular camera island template. Not calibrated to a retail SKU.",
+    "updatedAt": "2026-12-24T09:00:00Z",
+    "calibrationHistory": [
+      {
+        "version": 1,
+        "timestamp": "2026-12-24T09:00:00Z",
+        "note": "Initial DEMO template generated locally",
+        "validated": false
+      }
+    ],
+    "referenceImageUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221000%22%20height%3D%222000%22%20viewBox%3D%220%200%201000%202000%22%3E%0A%20%20%3Cdefs%3E%0A%20%20%20%20%3ClinearGradient%20id%3D%22bodyGrad%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23353942%22%20%2F%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%2255%25%22%20stop-color%3D%22%2325272d%22%20%2F%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23353942%22%20%2F%3E%0A%20%20%20%20%3C%2FlinearGradient%3E%0A%20%20%20%20%3ClinearGradient%20id%3D%22islandGrad%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%232c2e35%22%20%2F%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%2250%25%22%20stop-color%3D%22%23191a1f%22%20%2F%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%2326282f%22%20%2F%3E%0A%20%20%20%20%3C%2FlinearGradient%3E%0A%20%20%20%20%3CradialGradient%20id%3D%22lensGrad%22%20cx%3D%2238%25%22%20cy%3D%2235%25%22%20r%3D%2265%25%22%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%232a3c63%22%20%2F%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%2250%25%22%20stop-color%3D%22%230d1322%22%20%2F%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%2305060a%22%20%2F%3E%0A%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%3C%2Fdefs%3E%0A%20%20%3Crect%20width%3D%221000%22%20height%3D%222000%22%20fill%3D%22%23ffffff%22%20%2F%3E%0A%20%20%3Crect%20x%3D%22145%22%20y%3D%22160%22%20width%3D%22710%22%20height%3D%221680%22%20rx%3D%2285%22%20fill%3D%22url(%23bodyGrad)%22%20stroke%3D%22%235b5e66%22%20stroke-width%3D%225%22%20%2F%3E%0A%20%20%3Crect%20x%3D%22151%22%20y%3D%22166%22%20width%3D%22698%22%20height%3D%221668%22%20rx%3D%2279%22%20fill%3D%22none%22%20stroke%3D%22rgba(255%2C255%2C255%2C0.14)%22%20stroke-width%3D%222%22%20%2F%3E%0A%20%20%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22500%22%20cy%3D%22430%22%20r%3D%22215%22%20fill%3D%22%23121316%22%20stroke%3D%22%234c4f57%22%20stroke-width%3D%225%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22500%22%20cy%3D%22430%22%20r%3D%22172%22%20fill%3D%22%231c1e24%22%20stroke%3D%22%232d3038%22%20stroke-width%3D%222%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22500%22%20cy%3D%22430%22%20r%3D%22120.4%22%20fill%3D%22%230a0c10%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22500%22%20cy%3D%22430%22%20r%3D%2290.3%22%20fill%3D%22url(%23lensGrad)%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22500%22%20cy%3D%22430%22%20r%3D%2247.3%22%20fill%3D%22%2305070c%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22465.6%22%20cy%3D%22391.3%22%20r%3D%2221.5%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.48%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22530.1%22%20cy%3D%22460.1%22%20r%3D%2211.825%22%20fill%3D%22%237db4ff%22%20opacity%3D%220.45%22%20%2F%3E%0A%20%20%20%20%20%20%0A%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22425%22%20cy%3D%22370%22%20r%3D%2248%22%20fill%3D%22%23121316%22%20stroke%3D%22%234c4f57%22%20stroke-width%3D%225%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22425%22%20cy%3D%22370%22%20r%3D%2238.400000000000006%22%20fill%3D%22%231c1e24%22%20stroke%3D%22%232d3038%22%20stroke-width%3D%222%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22425%22%20cy%3D%22370%22%20r%3D%2226.880000000000003%22%20fill%3D%22%230a0c10%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22425%22%20cy%3D%22370%22%20r%3D%2220.16%22%20fill%3D%22url(%23lensGrad)%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22425%22%20cy%3D%22370%22%20r%3D%2210.56%22%20fill%3D%22%2305070c%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22417.32%22%20cy%3D%22361.36%22%20r%3D%224.800000000000001%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.48%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22431.72%22%20cy%3D%22376.72%22%20r%3D%222.64%22%20fill%3D%22%237db4ff%22%20opacity%3D%220.45%22%20%2F%3E%0A%20%20%20%20%20%20%0A%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22575%22%20cy%3D%22370%22%20r%3D%2248%22%20fill%3D%22%23121316%22%20stroke%3D%22%234c4f57%22%20stroke-width%3D%225%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22575%22%20cy%3D%22370%22%20r%3D%2238.400000000000006%22%20fill%3D%22%231c1e24%22%20stroke%3D%22%232d3038%22%20stroke-width%3D%222%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22575%22%20cy%3D%22370%22%20r%3D%2226.880000000000003%22%20fill%3D%22%230a0c10%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22575%22%20cy%3D%22370%22%20r%3D%2220.16%22%20fill%3D%22url(%23lensGrad)%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22575%22%20cy%3D%22370%22%20r%3D%2210.56%22%20fill%3D%22%2305070c%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22567.32%22%20cy%3D%22361.36%22%20r%3D%224.800000000000001%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.48%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22581.72%22%20cy%3D%22376.72%22%20r%3D%222.64%22%20fill%3D%22%237db4ff%22%20opacity%3D%220.45%22%20%2F%3E%0A%20%20%20%20%20%20%0A%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22425%22%20cy%3D%22496%22%20r%3D%2248%22%20fill%3D%22%23121316%22%20stroke%3D%22%234c4f57%22%20stroke-width%3D%225%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22425%22%20cy%3D%22496%22%20r%3D%2238.400000000000006%22%20fill%3D%22%231c1e24%22%20stroke%3D%22%232d3038%22%20stroke-width%3D%222%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22425%22%20cy%3D%22496%22%20r%3D%2226.880000000000003%22%20fill%3D%22%230a0c10%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22425%22%20cy%3D%22496%22%20r%3D%2220.16%22%20fill%3D%22url(%23lensGrad)%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22425%22%20cy%3D%22496%22%20r%3D%2210.56%22%20fill%3D%22%2305070c%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22417.32%22%20cy%3D%22487.36%22%20r%3D%224.800000000000001%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.48%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22431.72%22%20cy%3D%22502.72%22%20r%3D%222.64%22%20fill%3D%22%237db4ff%22%20opacity%3D%220.45%22%20%2F%3E%0A%20%20%20%20%20%20%0A%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22575%22%20cy%3D%22496%22%20r%3D%2248%22%20fill%3D%22%23121316%22%20stroke%3D%22%234c4f57%22%20stroke-width%3D%225%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22575%22%20cy%3D%22496%22%20r%3D%2238.400000000000006%22%20fill%3D%22%231c1e24%22%20stroke%3D%22%232d3038%22%20stroke-width%3D%222%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22575%22%20cy%3D%22496%22%20r%3D%2226.880000000000003%22%20fill%3D%22%230a0c10%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22575%22%20cy%3D%22496%22%20r%3D%2220.16%22%20fill%3D%22url(%23lensGrad)%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22575%22%20cy%3D%22496%22%20r%3D%2210.56%22%20fill%3D%22%2305070c%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22567.32%22%20cy%3D%22487.36%22%20r%3D%224.800000000000001%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.48%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22581.72%22%20cy%3D%22502.72%22%20r%3D%222.64%22%20fill%3D%22%237db4ff%22%20opacity%3D%220.45%22%20%2F%3E%0A%20%20%20%20%20%20%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22735%22%20cy%3D%22264%22%20r%3D%2225%22%20fill%3D%22%232b2d33%22%20stroke%3D%22%2352555e%22%20stroke-width%3D%223%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22735%22%20cy%3D%22264%22%20r%3D%2218%22%20fill%3D%22%23f5e6c4%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22735%22%20cy%3D%22264%22%20r%3D%2211.25%22%20fill%3D%22%23fff8e3%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%0A%20%20%3Ctext%20x%3D%22500%22%20y%3D%221638.4%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-size%3D%2220%22%20fill%3D%22rgba(255%2C255%2C255%2C0.28)%22%20text-anchor%3D%22middle%22%20letter-spacing%3D%223%22%3EDEMO%20TEMPLATE%3C%2Ftext%3E%0A%3C%2Fsvg%3E"
+  },
+  {
+    "id": "demo-pixel-visor",
+    "brand": "Google Pixel",
+    "series": "Pixel Demo",
+    "model": "DEMO Bar Visor",
+    "variant": "Horizontal Pill",
+    "canvas": {
+      "width": 1000,
+      "height": 2000
+    },
+    "body": {
+      "x": 0.14,
+      "y": 0.085,
+      "width": 0.72,
+      "height": 0.83,
+      "cornerRadius": 0.09
+    },
+    "safeArea": {
+      "x": 0.18,
+      "y": 0.28,
+      "width": 0.64,
+      "height": 0.58
+    },
+    "bodyColorHex": "#3c4045",
+    "cutouts": [
+      {
+        "id": "px-bar",
+        "name": "visor_module",
+        "type": "rounded_rect",
+        "purpose": "camera_module",
+        "x": 0.21,
+        "y": 0.15,
+        "width": 0.58,
+        "height": 0.082,
+        "cornerRadius": 0.07,
+        "preserveReference": true
+      },
+      {
+        "id": "px-c1",
+        "name": "wide_lens",
+        "type": "circle",
+        "purpose": "camera",
+        "x": 0.32,
+        "y": 0.191,
+        "radius": 0.044,
+        "preserveReference": true
+      },
+      {
+        "id": "px-c2",
+        "name": "ultra_lens",
+        "type": "circle",
+        "purpose": "camera",
+        "x": 0.45,
+        "y": 0.191,
+        "radius": 0.044,
+        "preserveReference": true
+      },
+      {
+        "id": "px-c3",
+        "name": "tele_lens",
+        "type": "circle",
+        "purpose": "camera",
+        "x": 0.58,
+        "y": 0.191,
+        "radius": 0.044,
+        "preserveReference": true
+      },
+      {
+        "id": "px-fl",
+        "name": "flash",
+        "type": "circle",
+        "purpose": "flash",
+        "x": 0.71,
+        "y": 0.178,
+        "radius": 0.018,
+        "preserveReference": true
+      },
+      {
+        "id": "px-s1",
+        "name": "temp_sensor",
+        "type": "circle",
+        "purpose": "sensor",
+        "x": 0.71,
+        "y": 0.205,
+        "radius": 0.014,
+        "preserveReference": true
+      }
+    ],
+    "referenceImageName": "demo_pixel_visor_ref.svg",
+    "validated": false,
+    "isDemo": true,
+    "version": 1,
+    "notes": "DEMO horizontal visor template.",
+    "updatedAt": "2026-12-24T09:00:00Z",
+    "calibrationHistory": [
+      {
+        "version": 1,
+        "timestamp": "2026-12-24T09:00:00Z",
+        "note": "Initial DEMO template generated locally",
+        "validated": false
+      }
+    ],
+    "referenceImageUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221000%22%20height%3D%222000%22%20viewBox%3D%220%200%201000%202000%22%3E%0A%20%20%3Cdefs%3E%0A%20%20%20%20%3ClinearGradient%20id%3D%22bodyGrad%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%233c4045%22%20%2F%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%2255%25%22%20stop-color%3D%22%2325272d%22%20%2F%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%233c4045%22%20%2F%3E%0A%20%20%20%20%3C%2FlinearGradient%3E%0A%20%20%20%20%3ClinearGradient%20id%3D%22islandGrad%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%232c2e35%22%20%2F%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%2250%25%22%20stop-color%3D%22%23191a1f%22%20%2F%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%2326282f%22%20%2F%3E%0A%20%20%20%20%3C%2FlinearGradient%3E%0A%20%20%20%20%3CradialGradient%20id%3D%22lensGrad%22%20cx%3D%2238%25%22%20cy%3D%2235%25%22%20r%3D%2265%25%22%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%232a3c63%22%20%2F%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%2250%25%22%20stop-color%3D%22%230d1322%22%20%2F%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%2305060a%22%20%2F%3E%0A%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%3C%2Fdefs%3E%0A%20%20%3Crect%20width%3D%221000%22%20height%3D%222000%22%20fill%3D%22%23ffffff%22%20%2F%3E%0A%20%20%3Crect%20x%3D%22140%22%20y%3D%22170%22%20width%3D%22720%22%20height%3D%221660%22%20rx%3D%2290%22%20fill%3D%22url(%23bodyGrad)%22%20stroke%3D%22%235b5e66%22%20stroke-width%3D%225%22%20%2F%3E%0A%20%20%3Crect%20x%3D%22146%22%20y%3D%22176%22%20width%3D%22708%22%20height%3D%221648%22%20rx%3D%2284%22%20fill%3D%22none%22%20stroke%3D%22rgba(255%2C255%2C255%2C0.14)%22%20stroke-width%3D%222%22%20%2F%3E%0A%20%20%0A%20%20%20%20%20%20%20%20%20%20%3Crect%20x%3D%22210%22%20y%3D%22300%22%20width%3D%22580%22%20height%3D%22164%22%20rx%3D%2270%22%20fill%3D%22%231b1c20%22%20stroke%3D%22%233f4148%22%20stroke-width%3D%224%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%3Crect%20x%3D%22215%22%20y%3D%22305%22%20width%3D%22570%22%20height%3D%22154%22%20rx%3D%2266%22%20fill%3D%22url(%23islandGrad)%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%0A%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22320%22%20cy%3D%22382%22%20r%3D%2244%22%20fill%3D%22%23121316%22%20stroke%3D%22%234c4f57%22%20stroke-width%3D%225%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22320%22%20cy%3D%22382%22%20r%3D%2235.2%22%20fill%3D%22%231c1e24%22%20stroke%3D%22%232d3038%22%20stroke-width%3D%222%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22320%22%20cy%3D%22382%22%20r%3D%2224.64%22%20fill%3D%22%230a0c10%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22320%22%20cy%3D%22382%22%20r%3D%2218.48%22%20fill%3D%22url(%23lensGrad)%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22320%22%20cy%3D%22382%22%20r%3D%229.68%22%20fill%3D%22%2305070c%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22312.96%22%20cy%3D%22374.08%22%20r%3D%224.4%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.48%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22326.16%22%20cy%3D%22388.16%22%20r%3D%222.42%22%20fill%3D%22%237db4ff%22%20opacity%3D%220.45%22%20%2F%3E%0A%20%20%20%20%20%20%0A%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22450%22%20cy%3D%22382%22%20r%3D%2244%22%20fill%3D%22%23121316%22%20stroke%3D%22%234c4f57%22%20stroke-width%3D%225%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22450%22%20cy%3D%22382%22%20r%3D%2235.2%22%20fill%3D%22%231c1e24%22%20stroke%3D%22%232d3038%22%20stroke-width%3D%222%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22450%22%20cy%3D%22382%22%20r%3D%2224.64%22%20fill%3D%22%230a0c10%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22450%22%20cy%3D%22382%22%20r%3D%2218.48%22%20fill%3D%22url(%23lensGrad)%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22450%22%20cy%3D%22382%22%20r%3D%229.68%22%20fill%3D%22%2305070c%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22442.96%22%20cy%3D%22374.08%22%20r%3D%224.4%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.48%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22456.16%22%20cy%3D%22388.16%22%20r%3D%222.42%22%20fill%3D%22%237db4ff%22%20opacity%3D%220.45%22%20%2F%3E%0A%20%20%20%20%20%20%0A%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22580%22%20cy%3D%22382%22%20r%3D%2244%22%20fill%3D%22%23121316%22%20stroke%3D%22%234c4f57%22%20stroke-width%3D%225%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22580%22%20cy%3D%22382%22%20r%3D%2235.2%22%20fill%3D%22%231c1e24%22%20stroke%3D%22%232d3038%22%20stroke-width%3D%222%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22580%22%20cy%3D%22382%22%20r%3D%2224.64%22%20fill%3D%22%230a0c10%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22580%22%20cy%3D%22382%22%20r%3D%2218.48%22%20fill%3D%22url(%23lensGrad)%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22580%22%20cy%3D%22382%22%20r%3D%229.68%22%20fill%3D%22%2305070c%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22572.96%22%20cy%3D%22374.08%22%20r%3D%224.4%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.48%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22586.16%22%20cy%3D%22388.16%22%20r%3D%222.42%22%20fill%3D%22%237db4ff%22%20opacity%3D%220.45%22%20%2F%3E%0A%20%20%20%20%20%20%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22710%22%20cy%3D%22356%22%20r%3D%2218%22%20fill%3D%22%232b2d33%22%20stroke%3D%22%2352555e%22%20stroke-width%3D%223%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22710%22%20cy%3D%22356%22%20r%3D%2212.959999999999999%22%20fill%3D%22%23f5e6c4%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22710%22%20cy%3D%22356%22%20r%3D%228.1%22%20fill%3D%22%23fff8e3%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22710%22%20cy%3D%22410%22%20r%3D%2214%22%20fill%3D%22%23141518%22%20stroke%3D%22%233e4149%22%20stroke-width%3D%223%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22710%22%20cy%3D%22410%22%20r%3D%227.700000000000001%22%20fill%3D%22%23232938%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%0A%20%20%3Ctext%20x%3D%22500%22%20y%3D%221630.8%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-size%3D%2220%22%20fill%3D%22rgba(255%2C255%2C255%2C0.28)%22%20text-anchor%3D%22middle%22%20letter-spacing%3D%223%22%3EDEMO%20TEMPLATE%3C%2Ftext%3E%0A%3C%2Fsvg%3E"
+  },
+  {
+    "id": "demo-xiaomi-quad",
+    "brand": "Xiaomi",
+    "series": "Redmi / Xiaomi Demo",
+    "model": "DEMO Quad Island",
+    "variant": "Rounded Corner Module",
+    "canvas": {
+      "width": 1000,
+      "height": 2000
+    },
+    "body": {
+      "x": 0.145,
+      "y": 0.08,
+      "width": 0.71,
+      "height": 0.84,
+      "cornerRadius": 0.068
+    },
+    "safeArea": {
+      "x": 0.18,
+      "y": 0.34,
+      "width": 0.64,
+      "height": 0.54
+    },
+    "bodyColorHex": "#2c3037",
+    "cutouts": [
+      {
+        "id": "xm-mod",
+        "name": "camera_module",
+        "type": "rounded_rect",
+        "purpose": "camera_module",
+        "x": 0.185,
+        "y": 0.11,
+        "width": 0.29,
+        "height": 0.17,
+        "cornerRadius": 0.048,
+        "preserveReference": true
+      },
+      {
+        "id": "xm-c1",
+        "name": "main_cam",
+        "type": "circle",
+        "purpose": "camera",
+        "x": 0.265,
+        "y": 0.155,
+        "radius": 0.052,
+        "preserveReference": true
+      },
+      {
+        "id": "xm-c2",
+        "name": "ultra_cam",
+        "type": "circle",
+        "purpose": "camera",
+        "x": 0.265,
+        "y": 0.235,
+        "radius": 0.052,
+        "preserveReference": true
+      },
+      {
+        "id": "xm-c3",
+        "name": "macro_cam",
+        "type": "circle",
+        "purpose": "camera",
+        "x": 0.405,
+        "y": 0.155,
+        "radius": 0.036,
+        "preserveReference": true
+      },
+      {
+        "id": "xm-fl",
+        "name": "flash",
+        "type": "circle",
+        "purpose": "flash",
+        "x": 0.405,
+        "y": 0.235,
+        "radius": 0.022,
+        "preserveReference": true
+      }
+    ],
+    "referenceImageName": "demo_xiaomi_quad_ref.svg",
+    "validated": false,
+    "isDemo": true,
+    "version": 1,
+    "notes": "DEMO rectangular island template for Xiaomi/Redmi/POCO testing.",
+    "updatedAt": "2026-12-24T09:00:00Z",
+    "calibrationHistory": [
+      {
+        "version": 1,
+        "timestamp": "2026-12-24T09:00:00Z",
+        "note": "Initial DEMO template generated locally",
+        "validated": false
+      }
+    ],
+    "referenceImageUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221000%22%20height%3D%222000%22%20viewBox%3D%220%200%201000%202000%22%3E%0A%20%20%3Cdefs%3E%0A%20%20%20%20%3ClinearGradient%20id%3D%22bodyGrad%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%232c3037%22%20%2F%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%2255%25%22%20stop-color%3D%22%2325272d%22%20%2F%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%232c3037%22%20%2F%3E%0A%20%20%20%20%3C%2FlinearGradient%3E%0A%20%20%20%20%3ClinearGradient%20id%3D%22islandGrad%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%232c2e35%22%20%2F%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%2250%25%22%20stop-color%3D%22%23191a1f%22%20%2F%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%2326282f%22%20%2F%3E%0A%20%20%20%20%3C%2FlinearGradient%3E%0A%20%20%20%20%3CradialGradient%20id%3D%22lensGrad%22%20cx%3D%2238%25%22%20cy%3D%2235%25%22%20r%3D%2265%25%22%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%232a3c63%22%20%2F%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%2250%25%22%20stop-color%3D%22%230d1322%22%20%2F%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%2305060a%22%20%2F%3E%0A%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%3C%2Fdefs%3E%0A%20%20%3Crect%20width%3D%221000%22%20height%3D%222000%22%20fill%3D%22%23ffffff%22%20%2F%3E%0A%20%20%3Crect%20x%3D%22145%22%20y%3D%22160%22%20width%3D%22710%22%20height%3D%221680%22%20rx%3D%2268%22%20fill%3D%22url(%23bodyGrad)%22%20stroke%3D%22%235b5e66%22%20stroke-width%3D%225%22%20%2F%3E%0A%20%20%3Crect%20x%3D%22151%22%20y%3D%22166%22%20width%3D%22698%22%20height%3D%221668%22%20rx%3D%2262%22%20fill%3D%22none%22%20stroke%3D%22rgba(255%2C255%2C255%2C0.14)%22%20stroke-width%3D%222%22%20%2F%3E%0A%20%20%0A%20%20%20%20%20%20%20%20%20%20%3Crect%20x%3D%22185%22%20y%3D%22220%22%20width%3D%22290%22%20height%3D%22340%22%20rx%3D%2248%22%20fill%3D%22%231b1c20%22%20stroke%3D%22%233f4148%22%20stroke-width%3D%224%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%3Crect%20x%3D%22190%22%20y%3D%22225%22%20width%3D%22280%22%20height%3D%22330%22%20rx%3D%2244%22%20fill%3D%22url(%23islandGrad)%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%0A%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22265%22%20cy%3D%22310%22%20r%3D%2252%22%20fill%3D%22%23121316%22%20stroke%3D%22%234c4f57%22%20stroke-width%3D%225%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22265%22%20cy%3D%22310%22%20r%3D%2241.6%22%20fill%3D%22%231c1e24%22%20stroke%3D%22%232d3038%22%20stroke-width%3D%222%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22265%22%20cy%3D%22310%22%20r%3D%2229.120000000000005%22%20fill%3D%22%230a0c10%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22265%22%20cy%3D%22310%22%20r%3D%2221.84%22%20fill%3D%22url(%23lensGrad)%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22265%22%20cy%3D%22310%22%20r%3D%2211.44%22%20fill%3D%22%2305070c%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22256.68%22%20cy%3D%22300.64%22%20r%3D%225.2%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.48%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22272.28%22%20cy%3D%22317.28%22%20r%3D%222.86%22%20fill%3D%22%237db4ff%22%20opacity%3D%220.45%22%20%2F%3E%0A%20%20%20%20%20%20%0A%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22265%22%20cy%3D%22470%22%20r%3D%2252%22%20fill%3D%22%23121316%22%20stroke%3D%22%234c4f57%22%20stroke-width%3D%225%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22265%22%20cy%3D%22470%22%20r%3D%2241.6%22%20fill%3D%22%231c1e24%22%20stroke%3D%22%232d3038%22%20stroke-width%3D%222%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22265%22%20cy%3D%22470%22%20r%3D%2229.120000000000005%22%20fill%3D%22%230a0c10%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22265%22%20cy%3D%22470%22%20r%3D%2221.84%22%20fill%3D%22url(%23lensGrad)%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22265%22%20cy%3D%22470%22%20r%3D%2211.44%22%20fill%3D%22%2305070c%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22256.68%22%20cy%3D%22460.64%22%20r%3D%225.2%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.48%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22272.28%22%20cy%3D%22477.28%22%20r%3D%222.86%22%20fill%3D%22%237db4ff%22%20opacity%3D%220.45%22%20%2F%3E%0A%20%20%20%20%20%20%0A%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22405%22%20cy%3D%22310%22%20r%3D%2236%22%20fill%3D%22%23121316%22%20stroke%3D%22%234c4f57%22%20stroke-width%3D%225%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22405%22%20cy%3D%22310%22%20r%3D%2228.8%22%20fill%3D%22%231c1e24%22%20stroke%3D%22%232d3038%22%20stroke-width%3D%222%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22405%22%20cy%3D%22310%22%20r%3D%2220.160000000000004%22%20fill%3D%22%230a0c10%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22405%22%20cy%3D%22310%22%20r%3D%2215.12%22%20fill%3D%22url(%23lensGrad)%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22405%22%20cy%3D%22310%22%20r%3D%227.92%22%20fill%3D%22%2305070c%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22399.24%22%20cy%3D%22303.52%22%20r%3D%223.6%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.48%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22410.04%22%20cy%3D%22315.04%22%20r%3D%221.98%22%20fill%3D%22%237db4ff%22%20opacity%3D%220.45%22%20%2F%3E%0A%20%20%20%20%20%20%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22405%22%20cy%3D%22470%22%20r%3D%2222%22%20fill%3D%22%232b2d33%22%20stroke%3D%22%2352555e%22%20stroke-width%3D%223%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22405%22%20cy%3D%22470%22%20r%3D%2215.84%22%20fill%3D%22%23f5e6c4%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22405%22%20cy%3D%22470%22%20r%3D%229.9%22%20fill%3D%22%23fff8e3%22%20%2F%3E%0A%20%20%20%20%20%20%20%20%0A%20%20%3Ctext%20x%3D%22500%22%20y%3D%221638.4%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-size%3D%2220%22%20fill%3D%22rgba(255%2C255%2C255%2C0.28)%22%20text-anchor%3D%22middle%22%20letter-spacing%3D%223%22%3EDEMO%20TEMPLATE%3C%2Ftext%3E%0A%3C%2Fsvg%3E"
+  }
+]
